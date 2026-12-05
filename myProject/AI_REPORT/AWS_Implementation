@@ -7,7 +7,8 @@ A SMALL PORTION OF PROMPTS THAT WERE USED (A large portion was debugging on the 
 
     sudo apt install nginx mysql-server git unzip curl -y
 
-    sudo apt install php8.3-fpm php8.3-mysql php8.3-mbstring php8.3-xml php8.3-bcmath php8.3-curl php8.3-zip php8.3-gd php8.3-intl -y
+    sudo apt install php8.3-fpm php8.3-mysql php8.3-mbstring php8.3-xml php8.3-bcmath php8.3-curl
+    php8.3-zip php8.3-gd php8.3-intl -y
 
     sudo mysql
 
@@ -21,7 +22,8 @@ A SMALL PORTION OF PROMPTS THAT WERE USED (A large portion was debugging on the 
 
 2. how do i get my database onto ec2
 
-    In MySQL Workbench, open Server → Data Export, select your database schema, choose Dump Structure and Data, pick Export to Self-Contained File, and run Start Export.
+    In MySQL Workbench, open Server → Data Export, select your database schema, choose Dump
+    Structure and Data, pick Export to Self-Contained File, and run Start Export.
 
     scp -i ~/.ssh/laravel-ec2-key.pem /path/to/local_db.sql ubuntu@YOUR_EC2_PUBLIC_IP:~/
 
@@ -32,16 +34,19 @@ A SMALL PORTION OF PROMPTS THAT WERE USED (A large portion was debugging on the 
     php artisan config:clear
     php artisan tinker --execute="echo DB::connection()->getPdo() ? 'DB OK' : 'DB FAIL';"
 
-    The terminal started to give me errors and there are a lot of other prompts of me debugging the database
+    The terminal started to give me errors and there are a lot of other prompts of me debugging the
+    database
 
-4. (This is not a prompt)During the debugging it gave me this after I realized I hadn't cloned in my repository
+4. (This is not a prompt)During the debugging it gave me this after I realized I hadn't cloned in my
+repository
 
     cd /var/www
     sudo git clone https://github.com/YOUR_USERNAME/YOUR_REPO.git laravel-app
     sudo chown -R $USER:www-data /var/www/laravel-app
     cd /var/www/laravel-app
 
-5. (This is not a prompt) After a while of debugging it finally told me that cloning did not include my .env file so it gave me this and got my database connected and working
+5. (This is not a prompt) After a while of debugging it finally told me that cloning did not include
+my .env file so it gave me this and got my database connected and working
      
     cp .env.example .env
     php artisan key:generate
@@ -57,7 +62,17 @@ A SMALL PORTION OF PROMPTS THAT WERE USED (A large portion was debugging on the 
     php artisan config:clear
     php artisan tinker --execute="echo DB::connection()->getPdo() ? 'DB OK' : 'DB FAIL';"
 
-6. After all of that it assisted me in setting up nginx and getting my URL to point to the elastic IP. This resulted in many errors that took a ridiculous amount of time for me to figure out it was my security group preventing it from listening on ports 80, 443, and 22. It helped me to add the elastic IP to the DNS on Square space.
+6. After all of that it assisted me in setting up nginx and getting my URL to point to the elastic
+IP. This resulted in many errors that took a ridiculous amount of time for me to figure out it was
+my security group preventing it from listening on ports 80, 443, and 22. It helped me to add the
+elastic IP to the DNS on Square space.
 
 TAKE AWAYS
-AI can be very useful in initiating or assisting in the construction of projects such as this. It can help with different bugs and can speed up the process of fixing and generating code. What AI is absolutely terrible at is fixing bugs that happen consistently after it gave a solution. It takes several prompts of telling it what it is doing is wrong until if finally figures out where it is trying to fix the problem isn't the correct position. AI loves to focus on one area and it will believe that it is in the correct spot and will not budge until you tell it enough times it is wrong. AI isn't useful if you are trying to launch something onto a server through a terminal. It is awful at generating correct script and helping debug. 
+AI can be very useful in initiating or assisting in the construction of projects such as this. It
+can help with different bugs and can speed up the process of fixing and generating code. What AI is
+absolutely terrible at is fixing bugs that happen consistently after it gave a solution. It takes
+several prompts of telling it what it is doing is wrong until if finally figures out where it is
+trying to fix the problem isn't the correct position. AI loves to focus on one area and it will
+believe that it is in the correct spot and will not budge until you tell it enough times it is
+wrong. AI isn't useful if you are trying to launch something onto a server through a terminal. It is
+awful at generating correct script and helping debug. 
