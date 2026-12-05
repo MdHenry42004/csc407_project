@@ -1,4 +1,4 @@
-<!--Added the html I had previously created and along with the design of the layout app and asked Gemini to add a nice design with CSS. It once again grabbed the cdn.tailwindcss.com-->
+
 @extends('layouts.app')
 
 @section('title', 'Church Events')

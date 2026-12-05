@@ -1,0 +1,25 @@
+PROMPTS THAT WERE USED IN GEMINI
+
+1. I gave it the portion of html that I created then decided to give it the instructions that we were
+given for the project and asked it to create the html that was needed for each page and use good CSS. 
+I took and copied what it gave and pasted it into the views that and it even created another view
+called layouts and gave contacts a second blade file called show.
+
+2. I then prompted it to generate the models that would be needed for project and submitted a pdf
+of the schema so that it could hopefully generate correct code. I then copied and pasted what it 
+gave into the models that it suggested to create.
+
+3. Finally I prompted it again with the schema to generate the controllers that were needed for the 
+project. I then copied what it gave into the controllers that it suggested to create. 
+
+4. I then attempted to start the project and as usual I was met with bugs and issues that plagued
+every inch of the project. I submitted screenshots and error codes of everything that was wrong with
+it. It got so bad that I had to creat a new chat with it as what it was suggesting was completely 
+stupid. It took hours and was extremely frustrating.
+
+TAKE AWAYS
+AI is completely useless if you are just prompting it with no real starting point. It does not do what
+it is asked to do. It takes an eternity to get it to properly work. Most of it's code is awful and
+filled with bugs. I learned that just using AI only is not the answer. It is better to have a skeleton
+for it to build off of and to do at least half of the background logic yourself. AI is not as 
+beneficial as many would believe. It can't write good secure code.

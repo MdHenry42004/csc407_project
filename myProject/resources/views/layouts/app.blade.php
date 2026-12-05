@@ -1,4 +1,4 @@
-<!--Asked Gemini to create a simple layout html file for other views to extend and from that it grabbed cdn.tailwindcss.com -->
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -10,7 +10,7 @@
 <body class="bg-gray-50 text-gray-800 font-sans antialiased">
     <nav class="bg-indigo-600 text-white shadow-md">
         <div class="max-w-7xl mx-auto px-4 py-3 flex justify-between items-center">
-            <h1 class="text-xl font-bold">Grace Fellowship Database</h1>
+            <h1 class="text-xl font-bold">Grace Fellowship</h1>
             <div class="space-x-4">
                 <a href="{{ route('contacts.index') }}" class="hover:underline">People</a>
                 <a href="{{ route('events.index') }}" class="hover:underline">Events</a>

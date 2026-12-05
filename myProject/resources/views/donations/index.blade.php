@@ -1,11 +1,11 @@
-<!--Added the html I had previously created and along with the design of the layout app and asked Gemini to add a nice design with CSS. It once again grabbed the cdn.tailwindcss.com-->
+
 @extends('layouts.app')
 
 @section('title', 'Church Donations')
 
 @section('content')
 <div class="flex justify-between items-center mb-6">
-    <h2 class="text-2xl font-semibold">Donations Ledger</h2>
+    <h2 class="text-2xl font-semibold">Donations</h2>
     <form method="GET" action="{{ route('donations.index') }}" class="flex items-center space-x-2">
         <input type="text" name="search" value="{{ $search ?? '' }}" placeholder="Search donations..." 
                class="border border-gray-300 rounded-lg px-4 py-2 focus:outline-none focus:ring-2 focus:ring-indigo-500">

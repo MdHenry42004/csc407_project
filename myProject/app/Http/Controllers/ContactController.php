@@ -1,8 +1,5 @@
 <?php
 
-/**
- * Asked Gemini to create this controller with the schema
- */
 namespace App\Http\Controllers;
 
 use App\Models\Contact;

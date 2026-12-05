@@ -1,6 +1,4 @@
-<!--Added the html I had previously created and along with the design of the layout app and asked Gemini to add a nice design with CSS. It once again grabbed the cdn.tailwindcss.com-->
-<!--Submitted some screenshots to Gemini to help assist in fixing bugs-->
-<!--Prompted Gemini with my html and the schema layout and asked it to help me create a better version of my code-->
+
 @extends('layouts.app')
 
 @section('title', $contact->First_Name . ' ' . $contact->Last_Name)

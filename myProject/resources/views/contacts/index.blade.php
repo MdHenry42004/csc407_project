@@ -1,14 +1,11 @@
-<!--Added the html I had previously created and along with the design of the layout app and asked Gemini to add a nice design with CSS. It once again grabbed the cdn.tailwindcss.com-->
-<!--Prompted Gemini with my html and the schema layout and asked it to help me create a better version of my code-->
-<!--Because of my time restraint I prompted Gemini to create an input for the donations-->
-<!--Submitted some screenshots to Gemini to help assist in fixing bugs-->
+
 @extends('layouts.app')
 
 @section('title', 'Church Members & People')
 
 @section('content')
 <div class="flex justify-between items-center mb-6">
-    <h2 class="text-2xl font-semibold">People Directory</h2>
+    <h2 class="text-2xl font-semibold">Directory</h2>
     
     <form method="GET" action="{{ route('contacts.index') }}" class="flex items-center space-x-2">
         <input type="text" name="search" value="{{ $search ?? '' }}" placeholder="Search people..." 
